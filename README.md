@@ -1,3 +1,5 @@
+<!-- SCREENSHOT: paste a screenshot of the dashboard here, e.g. ![dashboard](dashboard.png) -->
+
 # Customer Segmentation & Sales Analysis (Capstone)
 
 ## What
