@@ -1,4 +1,4 @@
-<!-- SCREENSHOT: paste a screenshot of the dashboard here, e.g. ![dashboard](dashboard.png) -->
+![Customer Shopping dashboard](customer-shopping-dashboard.jpg)
 
 # Customer Segmentation & Sales Analysis (Capstone)
 
@@ -14,9 +14,14 @@ A capstone project analysing 3,900 customer transaction records to segment custo
   3. **Analyse (SQL):** 10 business queries, for example revenue by gender, discount use vs spend, subscribers vs non-subscribers, New / Returning / Loyal customer segments, top products per category, revenue by age group.
   4. **Visualise (Power BI):** customer shopping dashboard.
 
-## Impact / Results
-- Customers grouped into New, Returning and Loyal segments to show high-value groups.
-- Answers business questions on discounts, subscriptions, shipping type and product ratings.
+## What the dashboard shows
+The figures below are the full dataset, with no filter applied.
+
+- **Headline cards:** 3.9K customers, average review rating 3.75, average purchase amount $59.76.
+- **Customers by subscription** (donut): 27% subscribed, 73% not.
+- **Revenue and sales by category** (bar charts): Clothing, Accessories, Footwear and Outerwear, with Clothing the highest on both.
+- **Revenue and sales by age group** (bar charts): Young, Middle_aged, Adult and Senior.
+- **Slicers:** subscription status, gender, category and shipping type, which filter the whole page.
 
 ## Files
 - `Capstone_Customer_shopping.ipynb`: Python cleaning and EDA
